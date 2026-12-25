@@ -1,6 +1,6 @@
 # Ants
 
-A photorealistic giant forest, seen from the height of an ant, with a nest to explore underneath it. You walk as one ant: over pebbles and pine needles, up tree trunks, along a birch log across a pond, and down into tunnels where the colony lives. Everything is drawn in real time in your browser with WebGPU.
+A photorealistic giant forest, seen from the height of an ant, with a nest to explore underneath it. You walk as one ant: over pebbles and pine needles, up tree trunks, along a birch log across a pond, and down into tunnels where the colony lives. Everything is drawn in real time in your browser with WebGPU. It has keyboard and mouse controls on a computer and touch controls on phones and tablets.
 
 **[Run it in your browser](https://t9t9.github.io/Ants/)** · [Original-quality 30-second video](https://t9t9.github.io/Ants/media/ants_tour_30s.mp4) · [Download the full 4K version](https://github.com/t9t9/Ants/releases/latest) · [Screenshots](#screenshots)
 
@@ -10,11 +10,17 @@ A photorealistic giant forest, seen from the height of an ant, with a nest to ex
 
 **Online:** open [t9t9.github.io/Ants](https://t9t9.github.io/Ants/). The first visit downloads about 460 MB, so give it a minute or more on a slow connection. The soil, bark and wood textures are 2048 px here, to fit the size limit of GitHub Pages.
 
+**On a phone or tablet:** open the same address. A lighter version with touch controls starts by itself. It downloads about 110 MB, so use Wi-Fi.
+
 **Offline, full quality:** download `Ants-full-4K.zip` (about 1 GB) from [Releases](https://github.com/t9t9/Ants/releases/latest), unzip it and double-click `index.html`. It needs no server, installation or internet connection. The soil, bark and wood textures are 4096 px.
 
-**What you need:** a recent desktop version of Chrome or Edge, and a dedicated graphics card that supports WebGPU. It has been tested in Chrome on Windows. Phones, Safari and Firefox have not been tested. If it runs slowly, open **Settings** and lower the resolution.
+**What you need on a computer:** a recent desktop version of Chrome or Edge, and a dedicated graphics card that supports WebGPU. It has been tested in Chrome on Windows. Safari and Firefox have not been tested. If it runs slowly, open **Settings** and lower the resolution.
+
+**What you need on a phone or tablet:** a recent model and a browser with WebGPU, such as the latest Chrome on Android or Safari on iOS 26. The mobile version has been tested only in Chrome on a PC set up to act like a phone, not on real phones, so its speed and memory use there are unknown. It lowers the resolution and detail by itself when it runs slowly.
 
 ## Controls
+
+### Keyboard and mouse
 
 | Key | Action |
 | --- | --- |
@@ -26,6 +32,21 @@ A photorealistic giant forest, seen from the height of an ant, with a nest to ex
 | F | Free camera on and off (Q and E move down and up) |
 | Tab | Back to the viewpoint |
 | H | Hide the on-screen text |
+
+### Touch
+
+| Touch | Action |
+| --- | --- |
+| Drag on the lower left | Walk, or fly in the free camera. A small push is slower |
+| Drag anywhere else | Look around |
+| Pinch | Zoom |
+| Run / Fast | Speed up, on and off |
+| Up and down arrows | Rise and sink in the free camera |
+| Swipe sideways while viewing a place | Next or previous place |
+
+Both landscape and portrait work. **Settings** has a full-screen button.
+
+### Start in a certain place
 
 Add `?at=queen` to the address to start in a certain place: `grove`, `pond`, `arch`, `rocks`, `door`, `hall`, `queen`, `nursery` or `store`.
 
@@ -50,7 +71,7 @@ Music: 'Path Through the Mountains' by Scott Buckley - released under CC-BY 4.0.
 
 ## Screenshots
 
-All screenshots are 1920 × 1080, taken in the full 4K version.
+All screenshots are 1920 × 1080. The mobile ones show the mobile version in Chrome on a PC set up to act like a phone. The rest are from the full 4K version.
 
 ### Walking
 
@@ -123,6 +144,36 @@ Press 1 to 9, or click a name, to jump to a place.
 ![The Korean interface with the settings panel open](media/screenshots/15-korean.jpg)
 
 The game starts in English. The KOR and ENG buttons switch the language, and the choice is remembered. Settings has the resolution and the depth of field.
+
+### Touch controls on phones and tablets
+
+![An ant on a birch log over a pond, with a movement stick on the left and a Run button on the right](media/screenshots/16-mobile-walk.jpg)
+
+Put your thumb down on the lower left and a stick appears there. Push it to walk, and drag on the rest of the screen to look around.
+
+### Running with a second finger
+
+![The Run button lit while the ant runs along the log](media/screenshots/17-mobile-run.jpg)
+
+Tap Run without letting go of the stick. Tap it again to walk.
+
+### Free camera on a phone
+
+![Mushroom caps from above, with up, down and Fast buttons](media/screenshots/18-mobile-fly.jpg)
+
+The stick flies, and the arrows move you up and down. Walk here puts the ant down where you are looking.
+
+### Choosing a place by touch
+
+![The Root Arch with a row of place names along the bottom](media/screenshots/19-mobile-places.jpg)
+
+Tap a name, or swipe sideways to go to the next place.
+
+### Portrait
+
+![Three portrait screens: choosing a place, running and the free camera](media/screenshots/20-mobile-portrait.jpg)
+
+Hold the phone upright and the buttons move to fit. From left to right: choosing a place, running, and the free camera.
 
 ## Credits
 
